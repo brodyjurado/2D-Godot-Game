@@ -20,6 +20,10 @@ window/size/viewport_width=488
 window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/cpp_builder/plugin.cfg")
+
 [gui]
 
 common/auto_focus_strategy=1
