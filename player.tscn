@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://chgxtewxjthfp" path="res://art/playerGrey_walk1.png" id="3_2hs0m"]
 [ext_resource type="Texture2D" uid="uid://csf7c5s61whq5" path="res://art/playerGrey_walk2.png" id="4_1jxqw"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_dw050"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_hqtel"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -34,13 +34,12 @@ animations = [{
 radius = 58.03
 height = 224.66
 
-[node name="Player" type="Area2D" unique_id=568779026]
+[node name="Area2D" type="Area2D" unique_id=716896181]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1821629787]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=91532127]
 scale = Vector2(0.5, 0.5)
-sprite_frames = SubResource("SpriteFrames_dw050")
+sprite_frames = SubResource("SpriteFrames_hqtel")
 animation = &"walk"
-frame_progress = 0.5077181
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=601784333]
 shape = SubResource("CapsuleShape2D_4flbx")
